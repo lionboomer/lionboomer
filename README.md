@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @lionboomer
 - 👀 I’m interested in Coding 📊 and Security Topics 🔒
-- 🌱 I’m currently working as a Security Engineer 💻 
+- 🌱 I’m currently working as a Security Manger 💻 
 - 💞️ I’m looking to collaborate on Security and Machine Learning Topics 🤖
 - 📫 How to reach me lion@witte-maler.de
 
