@@ -1,10 +1,44 @@
-- 👋 Hi, I’m @lionboomer
-- 👀 I’m interested in Coding 📊 and Security Topics 🔒
-- 🌱 I’m currently working as a Security Manger 💻 
-- 💞️ I’m looking to collaborate on Security and Machine Learning Topics 🤖
-- 📫 How to reach me lion@witte-maler.de
+# Hey, ich bin Lion 👋
 
-<!---
-lionboomer/lionboomer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**IT Security Consultant & Penetration Tester** — selbstständig seit März 2026 (Kleingewerbe)  
+M.Sc. Angewandte Informatik · Spezialisierung: Penetration Testing
+
+🌐 [lionwitte.de](https://lionwitte.de) · 📫 lion@witte-maler.de
+
+---
+
+## 🛡️ Was ich mache
+
+- **Penetration Testing** — Web, Network, Infrastructure
+- **Security Consulting** — Risikoanalyse, Hardening, Compliance
+- **HomeLab-Betrieb** — Eigenes Security-Lab mit Wazuh SIEM, Suricata IDS/IPS, VyOS Firewall, Dependency-Track SCA
+
+---
+
+## 🔧 Aktuelle Projekte
+
+| Projekt | Beschreibung |
+|---|---|
+| [homelab-config](https://github.com/lionboomer/homelab-config) | Proxmox HomeLab — Container-Setup, Netzwerk, Security-Stack |
+| **LionDash** | Self-hosted Dashboard mit JWT-Auth, Monitoring & JARVIS AI-Assistent |
+| **JARVIS** | Voice-gestützter AI-Assistent (Ollama + Piper TTS, lokal on-premise) |
+| **LionQuiz** | Lernplattform für IT-Security-Themen |
+
+---
+
+## 🧰 Tech Stack
+
+**Security:** Wazuh · Suricata · VyOS · Dependency-Track · Parrot OS  
+**Infra:** Proxmox · LXC · Caddy · Docker  
+**Dev:** Node.js · JavaScript · Python · Astro  
+**AI/ML:** Ollama · Gemma · lokale LLM-Infrastruktur
+
+---
+
+## 📊 GitHub Stats
+
+![Lion's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lionboomer&show_icons=true&theme=dark&hide_border=true)
+
+---
+
+*Offen für Security-Projekte, Pentest-Aufträge & Kooperationen.*
