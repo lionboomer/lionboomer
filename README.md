@@ -11,4 +11,4 @@ IT Security Consultant & Pentester · M.Sc. Angewandte Informatik
 
 | Projekt | Worum es geht | |
 |---|---|---|
-| **[Werwölfe von Düsterwald](https://github.com/lionboomer/werwolf)** | Werwolf-Spielleiter im Browser — Rollenvergabe, Nachtphasen, Zufallsereignisse und ein Erzähler mit Stimme. Ohne Server, ohne Anmeldung. | **[▶ Spielen](https://lionboomer.github.io/werwolf/)** |
+| **[Werwölfe von Schattenmoor](https://github.com/lionboomer/werwolf)** | Werwolf-Partyspiel im Browser — Pass-and-Play auf einem Gerät oder echter Multiplayer, jeder am eigenen Handy. Mit sprechendem Erzähler. | **[▶ Spielen](https://lionboomer.github.io/werwolf/)** |
